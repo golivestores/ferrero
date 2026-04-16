@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'CenturyGothic';
+  font-display: swap;
+  src: url("https://www.ferrerocareers.com/int/themes/ferrerocareers_theme/font/century-gothic/CenturyGothic.woff2") format("woff2"), url("https://www.ferrerocareers.com/int/themes/ferrerocareers_theme/font/century-gothic/CenturyGothic.woff") format("woff"), url("https://www.ferrerocareers.com/int/themes/ferrerocareers_theme/font/century-gothic/CenturyGothic.ttf") format("ttf");
+  font-weight: normal;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'CenturyGothicBold';
+  font-display: swap;
+  src: url("https://www.ferrerocareers.com/int/themes/ferrerocareers_theme/font/century-gothic/CenturyGothic-Bold.woff2") format("woff2"), url("https://www.ferrerocareers.com/int/themes/ferrerocareers_theme/font/century-gothic/CenturyGothic-Bold.woff") format("woff"), url("https://www.ferrerocareers.com/int/themes/ferrerocareers_theme/font/century-gothic/CenturyGothic-Bold.ttf") format("ttf");
+  font-weight: normal;
+  font-style: normal; }
+
+/*# sourceMappingURL=fonts.css.map */
